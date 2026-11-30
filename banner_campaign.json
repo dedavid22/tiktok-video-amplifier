@@ -1,0 +1,17 @@
+﻿{
+    "destination":  "https://dedavid22.github.io/tiktok-video-amplifier/profile/?utm_source=banneryield\u0026utm_medium=display\u0026utm_campaign=personal_tiktok",
+    "provider":  "BannerYield",
+    "status":  "BLOCKED_ACCOUNT_VERIFICATION",
+    "budget_eur":  0,
+    "credits_received":  null,
+    "impressions_verified":  null,
+    "clicks_verified":  null,
+    "tiktok_followers_attributed":  null,
+    "creative_files":  [
+                           "tiktok-728x90.png",
+                           "tiktok-468x60.png",
+                           "tiktok-300x250.png",
+                           "tiktok-125x125.png"
+                       ],
+    "checked_utc":  "2026-11-30T20:52:06.9069426Z"
+}
